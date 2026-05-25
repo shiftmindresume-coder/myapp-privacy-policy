@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – PromptAI</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #0A0A0F;
+      --card:     #1A1A2E;
+      --border:   rgba(255,255,255,0.08);
+      --blue:     #00D4FF;
+      --purple:   #8B5CF6;
+      --cyan:     #06FFA5;
+      --text:     #FFFFFF;
+      --muted:    #9090B0;
+      --subtle:   #606080;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #0A0A0F 0%, #1A1A2E 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .logo-ring {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--purple));
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    header h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(90deg, var(--blue), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    header .subtitle {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 212, 255, 0.3);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Sections ── */
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    section h2 .icon {
+      font-size: 20px;
+      -webkit-text-fill-color: initial;
+    }
+    section p { color: var(--muted); margin-bottom: 12px; }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    ul li {
+      color: var(--muted);
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--purple);
+      font-size: 12px;
+      top: 8px;
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(0, 212, 255, 0.06);
+      border: 1px solid rgba(0, 212, 255, 0.2);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .highlight strong { color: var(--cyan); }
+
+    /* ── Table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 14px;
+    }
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      color: var(--subtle);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      color: var(--muted);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    tr:last-child td { border-bottom: none; }
+    td:first-child { color: var(--text); font-weight: 500; }
+
+    /* ── Effective date bar ── */
+    .date-bar {
+      text-align: center;
+      color: var(--subtle);
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(139,92,246,0.15), rgba(0,212,255,0.08));
+      border: 1px solid rgba(139,92,246,0.3);
+      border-radius: 16px;
+      padding: 28px 32px;
+      text-align: center;
+      margin-top: 32px;
+    }
+    .contact-card h2 { color: var(--purple); justify-content: center; margin-bottom: 10px; }
+    .contact-card p { color: var(--muted); }
+    .contact-card a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--subtle);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 20px 18px; }
+      main { padding: 28px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ── -->
+<header>
+  <div class="logo-ring">✦</div>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">PromptAI – AI Prompt Generator</p>
+  <span class="badge">com.crede.prompt_generator</span>
+</header>
+
+<!-- ── Main content ── -->
+<main>
+
+  <p class="date-bar">Effective Date: May 25, 2026 &nbsp;·&nbsp; Last Updated: May 25, 2026</p>
+
+  <!-- 1. Overview -->
+  <section>
+    <h2><span class="icon">📋</span> 1. Overview</h2>
+    <p>
+      PromptAI ("we", "our", or "the app") is an AI prompt discovery and management application
+      developed by <strong>Twinixinfomedia / Crede</strong>. This Privacy Policy explains how we
+      collect, use, store, and protect information when you use PromptAI on your Android device.
+    </p>
+    <p>
+      By using PromptAI, you agree to the practices described in this policy. If you do not agree,
+      please discontinue use of the application.
+    </p>
+  </section>
+
+  <!-- 2. Information We Collect -->
+  <section>
+    <h2><span class="icon">🗂️</span> 2. Information We Collect</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>What We Collect</th>
+          <th>When</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Account Info</td>
+          <td>Username and email address</td>
+          <td>When you register or log in</td>
+        </tr>
+        <tr>
+          <td>Authentication</td>
+          <td>Encrypted JWT token stored in secure device storage</td>
+          <td>After successful login</td>
+        </tr>
+        <tr>
+          <td>Favourites</td>
+          <td>IDs of prompts you save</td>
+          <td>When you tap the save button</td>
+        </tr>
+        <tr>
+          <td>Usage Data</td>
+          <td>Prompt view counts (anonymous, no personal link)</td>
+          <td>When you open a prompt detail</td>
+        </tr>
+        <tr>
+          <td>Uploaded Images</td>
+          <td>Images you upload as an admin (stored on AWS S3)</td>
+          <td>When an admin adds or edits a prompt</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight">
+      <strong>We do not collect:</strong> location data, contacts, camera footage, microphone
+      recordings, advertising identifiers, or any device hardware information.
+    </div>
+  </section>
+
+  <!-- 3. How We Use Your Information -->
+  <section>
+    <h2><span class="icon">⚙️</span> 3. How We Use Your Information</h2>
+    <ul>
+      <li>To authenticate you and keep your session secure across app launches.</li>
+      <li>To save and restore your favourite prompts across devices.</li>
+      <li>To display personalised content (saved prompts, favourites count).</li>
+      <li>To improve prompt rankings and trending lists based on anonymous view counts.</li>
+      <li>To allow admin users to upload and manage prompt cover images.</li>
+    </ul>
+    <p style="margin-top:14px;">
+      We <strong>do not</strong> sell, rent, or trade your personal information to any third party.
+    </p>
+  </section>
+
+  <!-- 4. Data Storage & Security -->
+  <section>
+    <h2><span class="icon">🔒</span> 4. Data Storage &amp; Security</h2>
+    <ul>
+      <li>Your login token is stored using <strong>Flutter Secure Storage</strong>, which is backed by the Android Keystore — it is never written to plain shared preferences or local files.</li>
+      <li>Account data (username, email, hashed password) is stored on our secured server. Passwords are hashed with bcrypt and are never stored in plain text.</li>
+      <li>Uploaded images are stored in an <strong>AWS S3</strong> bucket with restricted access policies. Only admin-uploaded images are stored; regular users do not upload files.</li>
+      <li>All API communication uses <strong>HTTPS</strong> (TLS) to prevent interception in transit.</li>
+    </ul>
+  </section>
+
+  <!-- 5. Third-Party Services -->
+  <section>
+    <h2><span class="icon">🔗</span> 5. Third-Party Services</h2>
+    <p>PromptAI integrates with the following external services:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Privacy Policy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AWS S3</td>
+          <td>Admin image hosting</td>
+          <td>aws.amazon.com/privacy</td>
+        </tr>
+        <tr>
+          <td>ChatGPT / OpenAI</td>
+          <td>Optional AI tool (opened in WebView)</td>
+          <td>openai.com/privacy</td>
+        </tr>
+        <tr>
+          <td>Google Gemini</td>
+          <td>Optional AI tool (opened in WebView)</td>
+          <td>policies.google.com/privacy</td>
+        </tr>
+        <tr>
+          <td>Midjourney</td>
+          <td>Optional AI tool (opened in WebView)</td>
+          <td>midjourney.com/privacy-policy</td>
+        </tr>
+        <tr>
+          <td>Leonardo AI</td>
+          <td>Optional AI tool (opened in WebView)</td>
+          <td>leonardo.ai/privacy-policy</td>
+        </tr>
+        <tr>
+          <td>Runway / Kling AI</td>
+          <td>Optional AI tool (opened in WebView)</td>
+          <td>Respective platform policies</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight">
+      AI tools are opened in an <strong>in-app WebView browser</strong>. When you use those tools,
+      you are subject to their own privacy policies. PromptAI only copies the prompt text to your
+      clipboard — we do not read or transmit anything you type into those platforms.
+    </div>
+  </section>
+
+  <!-- 6. Children's Privacy -->
+  <section>
+    <h2><span class="icon">👶</span> 6. Children's Privacy</h2>
+    <p>
+      PromptAI is not directed at children under the age of <strong>13</strong>. We do not
+      knowingly collect personal information from children under 13. If you believe a child
+      has provided us with personal information, please contact us and we will promptly
+      delete it.
+    </p>
+  </section>
+
+  <!-- 7. Your Rights -->
+  <section>
+    <h2><span class="icon">✅</span> 7. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+      <li><strong>Correction</strong> — ask us to correct inaccurate account information.</li>
+      <li><strong>Deletion</strong> — request deletion of your account and associated data.</li>
+      <li><strong>Opt-out</strong> — stop using the app at any time; your session token is removed from your device when you log out.</li>
+    </ul>
+    <p style="margin-top:12px;">
+      To exercise any of these rights, contact us using the details in the Contact section below.
+    </p>
+  </section>
+
+  <!-- 8. Data Retention -->
+  <section>
+    <h2><span class="icon">🕒</span> 8. Data Retention</h2>
+    <ul>
+      <li>Account data is retained for as long as your account is active.</li>
+      <li>If you request account deletion, your email, username, and saved favourites will be permanently removed within <strong>30 days</strong>.</li>
+      <li>Anonymous view-count data is retained indefinitely as it contains no personally identifiable information.</li>
+      <li>Uploaded images are removed from AWS S3 within 30 days of a deletion request.</li>
+    </ul>
+  </section>
+
+  <!-- 9. Changes to This Policy -->
+  <section>
+    <h2><span class="icon">📝</span> 9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect changes in the app,
+      legal requirements, or our practices. When we make material changes, we will update
+      the <strong>Effective Date</strong> at the top of this page. Continued use of PromptAI
+      after changes are posted constitutes your acceptance of the revised policy.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <div class="contact-card">
+    <h2><span class="icon">📬</span> 10. Contact Us</h2>
+    <p>
+      If you have any questions, concerns, or data requests regarding this Privacy Policy,
+      please reach out to us:
+    </p>
+    <p style="margin-top:14px;">
+      <strong style="color:#fff;">Twinixinfomedia / Crede</strong><br/>
+      Email: <a href="mailto:ajayroman1092207@gmail.com">ajayroman1092207@gmail.com</a>
+    </p>
+  </div>
+
+</main>
+
+<!-- ── Footer ── -->
+<footer>
+  &copy; 2026 Twinixinfomedia / Crede &nbsp;·&nbsp; PromptAI &nbsp;·&nbsp;
+  All rights reserved
+</footer>
+
+</body>
+</html>
